@@ -13,3 +13,7 @@ https://www.deviantart.com/superiorgraphicss/art/Cartoon-Lava-through-rocks-5896
 # Informationsquellen
 
 https://docs.unity3d.com/
+
+https://docs.microsoft.com/
+
+https://living-sun.com/c/148478-make-text-appear-for-5-seconds-in-unity-c-unity3d.html
