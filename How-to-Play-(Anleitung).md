@@ -1,0 +1,1 @@
+Das Spiel wird mit den Tasten WASD oder Wahlweise mit den Pfeiltasten und mit der Leertaste (Space). Die WASD-Tasten werden zur Bewegung von links nach rechts benutzt und mit der Leertaste springt man. Das Ziel ist es durch das Run'n Gun Level zu kommen und dabei möglichst wenig Leben zu verlieren (3 Insgesamt). Die Leben können während eines Levels nicht neu generiert werden.
