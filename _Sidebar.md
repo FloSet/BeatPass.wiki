@@ -1,0 +1,1 @@
+[Anleitung](https://github.com/FloSet/BeatPass/wiki/How-to-Play-(Anleitung))
