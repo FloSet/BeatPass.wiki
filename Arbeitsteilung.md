@@ -11,4 +11,4 @@ Florian:
 Beide:
 - Gamedesign 
 - Ideen
-- Reports ( Problem Findung)
+- Reports (Problem Findung)
