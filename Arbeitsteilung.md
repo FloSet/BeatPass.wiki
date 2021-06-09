@@ -1,4 +1,4 @@
-Benn-Ole:
+Benn:
 - Dokumentation
 - Logo
 - Heraussuchen von Ressourcen
