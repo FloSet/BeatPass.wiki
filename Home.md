@@ -16,6 +16,8 @@ Genre: Run’n Gun
 
 # Inhalt
 
+[Anleitung] (https://github.com/FloSet/BeatPass/wiki/How-to-Play-(Anleitung))
+
 [Ziel und Idee](https://github.com/FloSet/BeatPass/wiki/Ziel-und-Idee)
 
 [Quellen](https://github.com/FloSet/BeatPass/wiki/Quellen)
