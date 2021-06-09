@@ -10,6 +10,8 @@ https://opengameart.org/content/sfxshoot
 
 https://BDcraft.net
 
+https://www.pngitem.com/middle/boxhh_cartoon-transparent-background-gold-coin-hd-png-download/
+
 Altes Projekt von Florian
 
 # Informationsquellen
