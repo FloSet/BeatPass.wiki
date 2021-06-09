@@ -20,4 +20,6 @@ Genre: Run’n Gun
 
 [Ziel und Idee](https://github.com/FloSet/BeatPass/wiki/Ziel-und-Idee)
 
+[Arbeitsteilung](https://github.com/FloSet/BeatPass/wiki/Arbeitsteilung)
+
 [Quellen](https://github.com/FloSet/BeatPass/wiki/Quellen)
