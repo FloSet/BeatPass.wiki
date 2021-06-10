@@ -12,6 +12,8 @@ https://BDcraft.net
 
 https://www.pngitem.com/middle/boxhh_cartoon-transparent-background-gold-coin-hd-png-download/
 
+https://assetstore.unity.com/packages/essentials/asset-packs/standard-assets-for-unity-2018-4-32351
+
 Altes Projekt von Florian
 
 # Informationsquellen
