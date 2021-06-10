@@ -1,1 +1,4 @@
 Unser Ziel bzw. Idee ist ein sogenanntes Run’n Gun Spiel. Unsere Figur hat die Möglichkeit Geschosse zu schießen bzw. Kugeln zu verschießen, welche aus der Figur selbst kommen. Es werden somit keine Waffen im Spiel vorkommen. Das Spiel besteht daraus ein Jump’n run Level zu absolvieren und dabei möglichst wenig von den auftauchenden Gegnern, die einen Angreifen, getroffen zu werden. Die Gegner kann man mit den Kugeln, die man schießt, ausschalten. Der Spieler hat drei Leben, welche während des Levels nicht regeneriert werden. Das Spiel soll eher einen fiktiven Look haben. 
+
+
+Im Entwicklungsprozess entstandene Ideen finden sich im ["Discussions"-Tab](https://github.com/FloSet/BeatPass/discussions/categories/ideas).
