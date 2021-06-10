@@ -4,6 +4,8 @@ This is a German school project, this is why I have to write in German.
 
 Fach: Informatik
 
+Thema: Programmierung eines Spiels
+
 Fachlehrer: K. Lachs
 
 Datum: 27.05.2021 – 10.06.2021
