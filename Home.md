@@ -6,8 +6,6 @@ Fach: Informatik
 
 Thema: Programmierung eines Spiels
 
-Einsatzmöglichkeiten: Unterhaltung
-
 Fachlehrer: K. Lachs
 
 Datum: 27.05.2021 – 10.06.2021
@@ -17,6 +15,8 @@ Namen: Benn-Ole Jechorek und Florian Schmidtke
 Projekt: „Beat Pass“
 
 Genre: Run’n Gun
+
+Einsatzmöglichkeiten: Unterhaltung
 
 # Inhalt
 
