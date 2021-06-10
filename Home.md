@@ -6,6 +6,8 @@ Fach: Informatik
 
 Thema: Programmierung eines Spiels
 
+Einsatzmöglichkeiten: Unterhaltung
+
 Fachlehrer: K. Lachs
 
 Datum: 27.05.2021 – 10.06.2021
