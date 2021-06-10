@@ -24,4 +24,6 @@ Genre: Run’n Gun
 
 [Arbeitsteilung](https://github.com/FloSet/BeatPass/wiki/Arbeitsteilung)
 
+[Vorhandene Fehler](https://github.com/FloSet/BeatPass/issues)
+
 [Quellen](https://github.com/FloSet/BeatPass/wiki/Quellen)
