@@ -28,4 +28,6 @@ Einsatzmöglichkeiten: Unterhaltung
 
 [Vorhandene Fehler](https://github.com/FloSet/BeatPass/issues)
 
+[Struktogramm](https://github.com/FloSet/BeatPass/wiki/Struktogramm)
+
 [Quellen](https://github.com/FloSet/BeatPass/wiki/Quellen)
